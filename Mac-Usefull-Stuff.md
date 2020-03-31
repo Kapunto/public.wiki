@@ -1,11 +1,8 @@
 # Terminal
 ## Navigating
 
- | Command  | Usage      |
- | -------- | ---------- |
- | cd       | Change Directory |
 
-| First Header  | Second Header |
+| Command  | Usage |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
+| cd  | Change Directory  |
 | Content Cell  | Content Cell  |
