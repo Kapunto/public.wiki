@@ -5,4 +5,7 @@
 | Command  | Usage |
 | ------------- | ------------- |
 | cd  | Change Directory  |
-| Content Cell  | Content Cell  |
+| ls  | List content  |
+
+More commands: 
+https://ss64.com/osx/
