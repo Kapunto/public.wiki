@@ -1,6 +1,6 @@
 # Terminal
 ## Navigating
 
-| Command | Usage |
-| -------- | ---------- |
-| cd       | Change Directory |
+ | Command | Usage |
+ | -------- | ---------- |
+ | cd       | Change Directory |
